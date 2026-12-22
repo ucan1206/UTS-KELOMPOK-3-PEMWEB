@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Produk - UTS Pemrograman Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigasi -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <h1 class="logo">Toko<span>Kampus</span></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Katalog</a></li>
+                    <li><a href="pemesanan.html">Pemesanan (<span id="cart-count">0</span>)</a></li>
+                    <li><a href="tentang.html">Tentang Kami</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="container">
+        <!-- Bagian Pencarian & Filter -->
+        <section class="filter-section" aria-label="Pencarian dan Filter Produk">
+            <input 
+                type="text" 
+                id="search-input" 
+                placeholder="Cari nama produk atau event..." 
+                aria-label="Cari produk"
+            >
+            <select id="category-filter" aria-label="Filter kategori">
+                <option value="all">Semua Kategori</option>
+                <option value="elektronik">Elektronik</option>
+                <option value="buku">Buku & Modul</option>
+                <option value="merchandise">Merchandise</option>
+            </select>
+        </section>
+
+        <!-- Kontainer Grid Produk (dirender oleh script.js) -->
+        <section id="product-list" class="product-grid" aria-label="Daftar Produk">
+            <!-- Kartu produk akan muncul di sini via JavaScript -->
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 - Kelompok 3. Dibuat untuk UTS Pemrograman Web.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

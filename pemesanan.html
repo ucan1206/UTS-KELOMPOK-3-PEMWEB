@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan & Checkout - UTS Pemrograman Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigasi -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <h1 class="logo">Toko<span>Kampus</span></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Katalog</a></li>
+                    <li><a href="pemesanan.html" class="active">Pemesanan (<span id="cart-count">0</span>)</a></li>
+                    <li><a href="tentang.html">Tentang Kami</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="container checkout-layout">
+        <!-- Kolom Kiri: Daftar Keranjang Belanja -->
+        <section class="cart-section" aria-label="Daftar Keranjang Belanja">
+            <h2>Keranjang Belanja Anda</h2>
+            <div id="cart-items-container">
+                <!-- Daftar item keranjang akan dirender secara dinamis oleh script.js -->
+                <p>Keranjang masih kosong. Silakan pilih produk di halaman Katalog.</p>
+            </div>
+            
+            <div class="cart-summary">
+                <p>Subtotal: <span id="cart-subtotal">Rp 0</span></p>
+                <p>Diskon (10% min. belanja Rp 500.000): <span id="cart-discount">Rp 0</span></p>
+                <h3>Total Akhir: <span id="cart-total">Rp 0</span></h3>
+            </div>
+        </section>
+
+        <!-- Kolom Kanan: Form Checkout & Validasi -->
+        <section class="form-section" aria-label="Formulir Pemesanan">
+            <h2>Data Pemesan</h2>
+            <form id="checkout-form" novalidate>
+                <div class="form-group">
+                    <label for="customer-name">Nama Lengkap *</label>
+                    <input type="text" id="customer-name" name="customerName" placeholder="Masukkan nama lengkap" required>
+                    <small class="error-msg" id="error-name"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-email">Email Aktif *</label>
+                    <input type="email" id="customer-email" name="customerEmail" placeholder="contoh@mahasiswa.ac.id" required>
+                    <small class="error-msg" id="error-email"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-phone">Nomor WhatsApp *</label>
+                    <input type="tel" id="customer-phone" name="customerPhone" placeholder="081234567890" required>
+                    <small class="error-msg" id="error-phone"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-address">Alamat / Fakultas Pengambilan *</label>
+                    <textarea id="customer-address" name="customerAddress" rows="3" placeholder="Masukkan alamat lengkap atau lokasi COD kampus" required></textarea>
+                    <small class="error-msg" id="error-address"></small>
+                </div>
+
+                <button type="submit" class="btn-primary btn-block">Proses Pesanan</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 - Kelompok 3. Dibuat untuk UTS Pemrograman Web.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
